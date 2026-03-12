@@ -1,0 +1,68 @@
+.complete-profile-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+    background: linear-gradient(135deg, #F0FDFA 0%, #ECFEFF 50%, #EFF6FF 100%);
+}
+
+.cp-container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: 40px;
+    box-shadow: var(--shadow-lg);
+}
+
+.cp-header {
+    margin-bottom: 32px;
+}
+
+.cp-header h1 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--dark-navy);
+    margin-bottom: 6px;
+}
+
+.cp-header p {
+    font-size: 0.9rem;
+    color: var(--slate);
+}
+
+.cp-role-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cp-roles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.cp-role-chip {
+    padding: 8px 16px;
+    border-radius: var(--radius-full);
+    border: 2px solid var(--border-color);
+    background: white;
+    color: var(--slate);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.cp-role-chip:hover {
+    border-color: var(--pulse-green);
+    color: var(--pulse-green);
+}
+
+.cp-role-chip.active {
+    border-color: var(--pulse-green);
+    background: var(--pulse-green);
+    color: white;
+}

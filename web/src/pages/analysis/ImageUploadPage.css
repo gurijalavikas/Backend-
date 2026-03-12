@@ -1,0 +1,70 @@
+.image-upload-page {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.upload-zone {
+    border: 2px dashed var(--border-color);
+    border-radius: var(--radius-xl);
+    padding: 60px 24px;
+    text-align: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    background: white;
+}
+
+.upload-zone:hover {
+    border-color: var(--pulse-green);
+    background: var(--pulse-green-light);
+}
+
+.upload-icon {
+    color: var(--pulse-green);
+    margin-bottom: 16px;
+}
+
+.upload-zone h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--dark-navy);
+    margin-bottom: 6px;
+}
+
+.upload-zone p {
+    color: var(--slate);
+    font-size: 0.9rem;
+}
+
+.upload-formats {
+    font-size: 0.8rem !important;
+    color: var(--slate-light) !important;
+    margin-top: 8px;
+}
+
+.preview-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.preview-image-wrapper {
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-height: 450px;
+}
+
+.preview-image {
+    max-width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+}
+
+.preview-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}

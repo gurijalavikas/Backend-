@@ -1,0 +1,108 @@
+.auth-form-header {
+    margin-bottom: 32px;
+}
+
+.auth-logo-small {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.auth-form-header h1 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--dark-navy);
+    margin-bottom: 6px;
+}
+
+.auth-form-header p {
+    font-size: 0.95rem;
+    color: var(--slate);
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.auth-error {
+    background: var(--error-bg);
+    color: var(--error-red);
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-left: 4px solid var(--error-red);
+}
+
+.auth-forgot-link {
+    text-align: right;
+}
+
+.auth-forgot-link button {
+    background: none;
+    border: none;
+    color: var(--pulse-green);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-forgot-link button:hover {
+    text-decoration: underline;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 24px;
+    color: var(--slate);
+    font-size: 0.9rem;
+}
+
+.auth-switch button {
+    background: none;
+    border: none;
+    color: var(--pulse-green);
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.auth-switch button:hover {
+    text-decoration: underline;
+}
+
+.auth-success {
+    background: var(--success-bg);
+    color: var(--success-green);
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-left: 4px solid var(--success-green);
+}
+
+.auth-back-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: none;
+    border: none;
+    color: var(--slate);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+.auth-back-btn:hover {
+    color: var(--dark-navy);
+}

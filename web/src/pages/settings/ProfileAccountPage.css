@@ -1,0 +1,58 @@
+.profile-account-page {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.pa-card {
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: 32px;
+    box-shadow: var(--shadow-md);
+}
+
+.pa-photo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.pa-avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: var(--radius-full);
+    background: var(--pulse-green-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--pulse-green);
+    overflow: hidden;
+    border: 3px solid var(--pulse-green);
+}
+
+.pa-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pa-change-photo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--pulse-green);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pa-change-photo:hover {
+    text-decoration: underline;
+}
+
+.pa-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}

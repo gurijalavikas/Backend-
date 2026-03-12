@@ -1,0 +1,130 @@
+.patients-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.patients-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.patients-header h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--dark-navy);
+}
+
+.patients-search-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 0 16px;
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-sm);
+}
+
+.patients-search-bar:focus-within {
+    border-color: var(--pulse-green);
+    box-shadow: 0 0 0 4px var(--pulse-green-light);
+}
+
+.patients-search-bar .search-icon {
+    color: var(--slate-light);
+    flex-shrink: 0;
+}
+
+.patients-search-bar input {
+    flex: 1;
+    padding: 14px 0;
+    border: none;
+    background: transparent;
+    color: var(--dark-navy);
+    font-size: 1rem;
+}
+
+.patients-search-bar input::placeholder {
+    color: var(--slate-light);
+}
+
+.patients-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.patients-list .card-body {
+    padding: 24px;
+}
+
+.patients-list .patient-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.patients-list .patient-avatar-sm {
+    width: 64px;
+    height: 64px;
+    background: var(--pulse-green-light);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--pulse-green);
+}
+
+.patients-list .patient-avatar-sm svg {
+    width: 32px;
+    height: 32px;
+}
+
+.patients-list .patient-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.patients-list .patient-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--dark-navy);
+}
+
+.patients-list .patient-meta {
+    font-size: 0.9rem;
+    color: var(--slate);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.patients-list .patient-chevron {
+    display: none;
+}
+
+.patients-empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--slate-light);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    background: white;
+    border-radius: var(--radius-xl);
+    border: 2px dashed var(--border-color);
+}
+
+.patients-empty p {
+    color: var(--slate);
+    font-size: 1.1rem;
+    font-weight: 500;
+}

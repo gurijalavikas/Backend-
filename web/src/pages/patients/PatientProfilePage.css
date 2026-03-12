@@ -1,0 +1,117 @@
+.patient-profile {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.pp-header-card {
+    background: linear-gradient(to right, white, var(--bg-light));
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+}
+
+.pp-header-card .card-body {
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    text-align: left;
+}
+
+.pp-avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: var(--radius-full);
+    background: var(--pulse-green-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--pulse-green);
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 191, 165, 0.2);
+}
+
+.pp-avatar svg {
+    width: 44px;
+    height: 44px;
+}
+
+.pp-header-info {
+    flex: 1;
+}
+
+.pp-header-info h2 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--dark-navy);
+    margin-bottom: 4px;
+}
+
+.pp-id {
+    font-size: 0.95rem;
+    color: var(--slate);
+    font-weight: 500;
+}
+
+.pp-section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--dark-navy);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pp-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.pp-info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1rem;
+    color: var(--slate);
+    padding: 16px;
+    background: var(--bg-light);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+}
+
+.pp-label {
+    font-weight: 600;
+    color: var(--slate);
+}
+
+.pp-value {
+    color: var(--dark-navy);
+    font-weight: 700;
+    margin-left: auto;
+}
+
+.pp-actions {
+    margin-top: 12px;
+    max-width: 400px;
+}
+
+@media (max-width: 768px) {
+    .pp-header-card .card-body {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .pp-info-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .pp-actions {
+        max-width: 100%;
+    }
+}

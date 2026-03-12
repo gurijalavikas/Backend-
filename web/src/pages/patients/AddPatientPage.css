@@ -1,0 +1,101 @@
+.add-patient-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    color: var(--slate);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 8px;
+    padding: 0;
+    transition: color var(--transition-fast);
+}
+
+.back-btn:hover {
+    color: var(--dark-navy);
+}
+
+.ap-card {
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: 40px;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border-light);
+}
+
+.ap-card h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--dark-navy);
+    margin-bottom: 8px;
+}
+
+.ap-subtitle {
+    font-size: 1rem;
+    color: var(--slate);
+    margin-bottom: 40px;
+}
+
+.ap-form {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.ap-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.gender-chips {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.gender-chip {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: white;
+    color: var(--slate);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    transition: all var(--transition-base);
+}
+
+.gender-chip:hover {
+    border-color: var(--pulse-green);
+    color: var(--pulse-green);
+}
+
+.gender-chip.active {
+    border-color: var(--pulse-green);
+    background: var(--pulse-green);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .ap-card {
+        padding: 32px 24px;
+    }
+
+    .ap-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
